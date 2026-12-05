@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kişisel Tanıtım | Mimarlık ve Tasarım Öğrencisi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Sayfa bölümleri">
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#fikir">Fikir Sayacı</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <button type="button" id="temaButonu">Koyu moda geç</button>
+  </header>
+
+  <main>
+    <section class="giris">
+      <img src="portrait.svg" alt="Bir öğrenciyi temsil eden sade çizim" width="160" height="160">
+      <div>
+        <h1>Merhaba!</h1>
+        <p>İkinci sınıf Mimarlık ve Tasarım öğrencisiyim.</p>
+      </div>
+    </section>
+
+    <section id="hakkimda">
+      <h2>Hakkımda</h2>
+      <p>Tasarım ve kişisel gelişimle ilgileniyorum. İhtiyaçlarıma yönelik küçük programlar yapabilmek için kodlama mantığını öğrenmek istiyorum.</p>
+      <h3>İlgi alanlarım ve hedefim</h3>
+      <ul>
+        <li>Tasarım</li>
+        <li>Kişisel gelişim</li>
+        <li>Kodlama mantığını öğrenmek</li>
+      </ul>
+      <p>Kodlama öğrenmek için bir kaynak: <a href="https://developer.mozilla.org/">MDN Web Docs (İngilizce)</a></p>
+    </section>
+
+    <section id="projeler">
+      <h2>Projelerim</h2>
+      <div class="kartlar">
+        <article class="kart">
+          <h3>Eşit Kolon Aralığı Hesaplayıcı</h3>
+          <p>Kolonlar arasındaki eşit aralığı hesaplamaya yönelik bir proje.</p>
+        </article>
+        <article class="kart">
+          <h3>Malzeme Kayıt Defteri</h3>
+          <p>Malzeme bilgilerini kayıt altında tutmaya yönelik bir proje.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="fikir">
+      <h2>Tasarım Fikri Sayacı</h2>
+      <p>Aklınıza yeni bir tasarım fikri geldikçe butona basın. Sınır: 10.</p>
+      <button type="button" id="fikirButonu">Fikir ekle</button>
+      <p id="fikirMesaji" aria-live="polite">Fikir sayısı: 0 / 10</p>
+    </section>
+
+    <section id="iletisim">
+      <h2>İletişim Formu (Demo)</h2>
+      <p>Bu form yalnızca bir denemedir. Yazdıklarınız gönderilmez ve kaydedilmez.</p>
+      <!-- Alanlarda bilerek "name" yok: JavaScript kapalıyken de veri gönderilmez. -->
+      <form id="iletisimFormu" novalidate>
+        <label for="ad">Ad</label>
+        <input type="text" id="ad" autocomplete="off" required>
+
+        <label for="eposta">E-posta</label>
+        <input type="email" id="eposta" autocomplete="off" required>
+
+        <label for="mesaj">Mesaj</label>
+        <input type="text" id="mesaj" autocomplete="off" required>
+
+        <button type="submit">Formu dene</button>
+        <p id="formMesaji" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>GEP1316 ders ödevi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
